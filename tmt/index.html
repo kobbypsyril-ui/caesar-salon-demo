@@ -226,6 +226,16 @@
   .reset.armed{border-color:var(--danger);color:var(--danger)}
   .hidden{display:none !important}
 </style>
+<script>document.documentElement.classList.add(/iPhone|iPad|iPod/.test(navigator.userAgent)?"os-ios":"os-android")</script>
+<style>
+.os-ios body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Helvetica,Arial,sans-serif}
+.os-ios .phone{border-radius:0}
+.os-ios .bubble{border-radius:18px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.os-ios .composer-row{border-radius:24px}
+.os-ios .chip{border-radius:18px;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif}
+.os-ios .btn{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif}
+.os-android body{font-family:Roboto,system-ui,sans-serif}
+</style>
 </head>
 <body>
 <div class="wrap">
